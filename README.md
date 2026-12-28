@@ -29,6 +29,8 @@ The data is public, but it is too big for GitHub (2.4 GB), so it is not in this 
 - **Test data:** 2023 (1,380,617 rows, 281 fraud), so the model is tested on a later year
 - "Doctors" here means everyone who prescribes medicines, including dentists and nurse practitioners
 
+  ## **Streamlit App Link** - https://medicare-fraud-risk.streamlit.app/
+
 ## How it works
 
 5 CSV files → SQL Server → Parquet file → Python notebook → ranked list of doctors
@@ -90,7 +92,7 @@ I used Python 3.14, SQL Server 2025 and ODBC Driver 18. The ban list is updated 
 
 - Add Medicare Part B data (medical services)
 - Add the years in between
-- Explain each score with SHAP in a small Streamlit app, with masked doctor IDs
+- Explain each score with SHAP in the app.
 
 ## Author
 
