@@ -4,6 +4,8 @@
 
 **Result:** the final model has a test ROC-AUC of **0.840**. Checking only the top 1% of doctors finds **16.7% of all fraud**, which is 16.7 times better than picking doctors at random.
 
+**Try the live app:** [Medicare Fraud Risk Calculator](https://medicare-fraud-risk.streamlit.app/)
+
 ## Main finding
 
 Many fraud doctors slow down before they are banned. **53% of fraud doctors lost more than half of their prescriptions in two years**, compared with 13% of normal doctors.
@@ -28,8 +30,6 @@ The data is public, but it is too big for GitHub (2.4 GB), so it is not in this 
 - **Training data:** 2019 and 2021 (2,527,968 rows, 453 fraud)
 - **Test data:** 2023 (1,380,617 rows, 281 fraud), so the model is tested on a later year
 - "Doctors" here means everyone who prescribes medicines, including dentists and nurse practitioners
-
-  ## **Streamlit App Link** - https://medicare-fraud-risk.streamlit.app/
 
 ## How it works
 
